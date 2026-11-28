@@ -10,6 +10,7 @@ holde dem oppdatert med Dependabot.
 | Workflow | Beskrivelse | Inputs | Outputs |
 | --- | --- | --- | --- |
 | `bygg-og-test-med-gradle.yml` | Bygger og tester med `./gradlew clean build`. | – | – |
+| `bygg-og-test-modul-med-gradle.yml` | Bygger og tester én modul med `./gradlew clean :<modul>:build`. | `modul` (påkrevd) | – |
 | `bygg-modul-image-med-jib.yml` | Bygger en modul som et image med Jib, lager SBOM, signerer og skanner for hemmeligheter. | `modul` (påkrevd) | `image_ref` |
 | `bygg-image-med-jib.yml` | Som over, men for enkeltmodulprosjekter. | – | `image_ref` |
 | `deploy.yml` | Deployer til Nais med `nais/deploy/actions/deploy` v3. Støtter eksisterende Kubernetes-manifester og Handlebars-templating. | `CLUSTER`, `RESOURCE`, `WORKLOAD_IMAGE` (påkrevd), `VARS` (valgfri) | – |
